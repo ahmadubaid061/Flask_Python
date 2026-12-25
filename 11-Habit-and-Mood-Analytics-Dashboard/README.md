@@ -2,7 +2,7 @@
 
 A simple Flask web app for tracking daily mood, sleep, water intake, exercise, and study time — with lightweight, automatically generated insights into how they relate to each other.
 
-**Live app:** https://mood-and-habits.vercel.app/
+**Live app:** https://mood-and-habits.vercel.app/ (freezed due to free hosting)
 
 ## Features
 
